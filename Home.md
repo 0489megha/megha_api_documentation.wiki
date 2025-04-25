@@ -20,3 +20,5 @@ Sample Idea on API Documentation:
 }
 ### Functionality:
 - > what we can do with stripe API
+- you can check credit detail
+- you can check bank details

@@ -12,9 +12,12 @@ Sample Idea on API Documentation:
 
 ### Request and Response:
 - > GET/POST/PUT/Delete and what we expect in response
--> For Get : 200 ok
- Request:
-{{baseURL}/v1/balance}
+'Get' operation is possible for this request!
+Endpoint for this operation
+'{{baseURL}/v1/balance}'
+
+Responses will return standard codes.
+Code 200: status ok
  Response:
 {
     "object": "list",

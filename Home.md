@@ -1,7 +1,7 @@
 Welcome to the megha_api_documentation wiki!
 
 #Sample Idea on API Documentation:
-# Introduction:
+### Introduction:
 - > About the API.
 # How to connect:
 - > Base URL.

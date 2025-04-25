@@ -10,8 +10,8 @@ Sample Idea on API Documentation:
 ### Request and Response:
 - > GET/POST/PUT/Delete and what we expect in response
 -> For Get : 200 ok
-   URL: {{baseUrl}}/v1/accounts
-   Response:
+  -> URL: {{baseUrl}}/v1/accounts
+   ->Response:
 {
     "object": "list",
     "data": [],

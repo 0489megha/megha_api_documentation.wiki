@@ -19,6 +19,6 @@ Sample Idea on API Documentation:
     "url": "/v1/accounts"
 }
 ### Functionality:
-What we can do with stripe API
+     #What we can do with stripe API
 - you can check credit detail
 - you can check bank details
